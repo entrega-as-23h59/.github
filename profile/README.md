@@ -31,6 +31,15 @@ O **AeroEye** é um projeto multidisciplinar que combina diferentes tecnologias 
 - **[Unity Project](https://github.com/entrega-as-23h59/AeroEye-Unity)**
   Projeto desenvolvido em **Unity**, destinado à componente de realidade virtual do AeroEye.
 
+- **[Backend](https://github.com/entrega-as-23h59/AeroEye-Backend)**
+  API e serviços de suporte à infraestrutura do projeto AeroEye.
+
+- **[Frontend](https://github.com/entrega-as-23h59/AeroEye-Frontend)**
+  Interface web para gestão e visualização dos dados do AeroEye.
+
+- **[iOS](https://github.com/entrega-as-23h59/AeroEye-iOS)**
+  Aplicação móvel nativa desenvolvida para dispositivos iOS.
+
 ---
 
 <div align="center">
