@@ -31,6 +31,9 @@ O **AeroEye** é um projeto multidisciplinar que combina diferentes tecnologias 
 - **[Unity Project](https://github.com/entrega-as-23h59/AeroEye-Unity)**
   Projeto desenvolvido em **Unity**, destinado à componente de realidade virtual do AeroEye.
 
+- **[Unity Auth](https://github.com/entrega-as-23h59/AeroEye-VR-Auth)**
+  Autenticação para o projeto da Unity feito com Compose (Kotlin)
+
 - **[Backend](https://github.com/entrega-as-23h59/AeroEye-Backend)**
   API e serviços de suporte à infraestrutura do projeto AeroEye.
 
