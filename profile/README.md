@@ -43,6 +43,9 @@ O **AeroEye** é um projeto multidisciplinar que combina diferentes tecnologias 
 - **[iOS](https://github.com/entrega-as-23h59/AeroEye-iOS)**
   Aplicação móvel nativa desenvolvida para dispositivos iOS.
 
+- **[Drone](https://github.com/entrega-as-23h59/AeroEye-Drone)**
+  Script de gestão do drone em Python
+
 ---
 
 <div align="center">
