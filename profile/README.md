@@ -46,6 +46,10 @@ O **AeroEye** é um projeto multidisciplinar que combina diferentes tecnologias 
 - **[Drone](https://github.com/entrega-as-23h59/AeroEye-Drone)**
   Script de gestão do drone em Python
 
+  - **[Model](https://github.com/entrega-as-23h59/AeroEye-Model)**
+  Pipeline e desenvolvimento do modelo de IA do projeto AeroEye.
+
+
 ---
 
 <div align="center">
